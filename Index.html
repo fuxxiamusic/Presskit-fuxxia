@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fuxxia Press Kit</title>
+<style>
+/* Reset */
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family: 'Arial', sans-serif; background:#000; color:#fff; line-height:1.6;}
+a {color:#fff; text-decoration:none;}
+.container {width:90%; max-width:1200px; margin:0 auto;}
+
+/* Hero */
+header {display:flex; flex-direction:column; justify-content:center; align-items:center; height:100vh; text-align:center; background:#000;}
+header h1 {font-size:4rem; letter-spacing:4px; margin-bottom:1rem;}
+header p {font-size:1.5rem; color:#ccc;}
+.lang-btns {margin-top:20px;}
+.lang-btns button {margin:0 10px; padding:10px 20px; border:none; cursor:pointer; background:#fff; color:#000; font-weight:bold; border-radius:5px;}
+
+/* Sections */
+section {padding:80px 0;}
+section h2 {font-size:2.5rem; text-align:center; margin-bottom:40px;}
+section p {max-width:800px; margin:20px auto; text-align:center;}
+.player {text-align:center; margin:40px 0;}
+.gallery {display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:20px;}
+.gallery img, .gallery video {width:100%; border-radius:10px;}
+.contact form {display:flex; flex-direction:column; max-width:600px; margin:0 auto;}
+.contact input, .contact textarea {margin:10px 0; padding:15px; border:none; border-radius:5px;}
+.contact button {padding:15px; border:none; border-radius:5px; background:#fff; color:#000; font-weight:bold; cursor:pointer;}
+footer {text-align:center; padding:40px 0; color:#888;}
+@media(max-width:768px){ header h1{font-size:3rem;} section h2{font-size:2rem;} }
+</style>
+</head>
+<body>
+
+<!-- Hero -->
+<header>
+  <h1>FUXXIA</h1>
+  <p>Afro · Organic · Melodic – DJ & Producer</p>
+  <p>Fuxxia é frequência, resiliência e luz</p>
+  <div class="lang-btns">
+    <button onclick="changeLang('pt')">PT</button>
+    <button onclick="changeLang('es')">ES</button>
+    <button onclick="changeLang('en')">EN</button>
+  </div>
+</header>
+
+<!-- Biografia -->
+<section id="bio">
+  <div class="container">
+    <h2>Biografia</h2>
+    <p id="bio-text">Fuxxia é frequência, resiliência e luz. DJ e produtora movida pela fé, pelo movimento e pela expansão através do som. Sua identidade musical tem como base a fusão entre Afro House, Organic e Melodic, criando narrativas sonoras profundas e envolventes. Nascida no silêncio e fortalecida pela disciplina, Fuxxia transforma experiências em ritmo e presença em energia sonora. Sua música atravessa fronteiras e cria pistas de dança que valorizam conexão, elegância e identidade. O que tentou limitá-la tornou-se combustível. O que foi desacreditado transformou-se em direção. Mais do que entretenimento, Fuxxia entrega experiências sonoras autorais, refletindo uma jornada internacional em constante evolução, guiada por propósito, sensibilidade artística e visão global.</p>
+  </div>
+</section>
+
+<!-- Identidade Musical -->
+<section id="music">
+  <div class="container">
+    <h2>Identidade Musical</h2>
+    <p>Afro House · Organic · Melodic</p>
+    <div class="player">
+      <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/123456789&color=%23ffffff&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- Galeria -->
+<section id="gallery">
+  <div class="container">
+    <h2>Destaques & Experiências</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/400x300" alt="Show 1">
+      <img src="https://via.placeholder.com/400x300" alt="Show 2">
+      <video controls src="https://www.w3schools.com/html/mov_bbb.mp4"></video>
+      <img src="https://via.placeholder.com/400x300" alt="Show 3">
+    </div>
+  </div>
+</section>
+
+<!-- Contato -->
+<section id="contact">
+  <div class="container">
+    <h2>Contato & Booking</h2>
+    <form>
+      <input type="text" placeholder="Nome" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Mensagem" rows="5" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+    <p style="text-align:center;margin-top:20px;">Email: contato@fuxxia.com</p>
+    <p style="text-align:center;margin-top:10px;"><a href="Fuxxia_PressKit.pdf" download>Download Press Kit PDF</a></p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2026 Fuxxia. Todos os direitos reservados.</p>
+</footer>
+
+<script>
+// Textos da biografia em 3 idiomas
+const bios = {
+  pt: `Fuxxia é frequência, resiliência e luz. DJ e produtora movida pela fé, pelo movimento e pela expansão através do som. Sua identidade musical tem como base a fusão entre Afro House, Organic e Melodic, criando narrativas sonoras profundas e envolventes. Nascida no silêncio e fortalecida pela disciplina, Fuxxia transforma experiências em ritmo e presença em energia sonora. Sua música atravessa fronteiras e cria pistas de dança que valorizam conexão, elegância e identidade. O que tentou limitá-la tornou-se combustível. O que foi desacreditado transformou-se em direção. Mais do que entretenimento, Fuxxia entrega experiências sonoras autorais, refletindo uma jornada internacional em constante evolução, guiada por propósito, sensibilidade artística e visão global.`,
+  es: `Fuxxia es frecuencia, resiliencia y luz. DJ y productora impulsada por la fe, el movimiento y la expansión a través del sonido. Su identidad musical se basa en la fusión de Afro House, Organic y Melodic, creando narrativas sonoras profundas e inmersivas. Nacida en el silencio y fortalecida por la disciplina, Fuxxia transforma experiencias en ritmo y presencia en energía sonora. Su música cruza fronteras y crea pistas de baile que valoran la conexión, la elegancia y la identidad. Lo que intentó limitarla se convirtió en combustible. Lo que fue subestimado se transformó en dirección. Más que entretenimiento, Fuxxia ofrece experiencias sonoras originales, reflejando un camino internacional en constante evolución, guiado por propósito, sensibilidad artística y visión global.`,
+  en: `Fuxxia is frequency, resilience and light. A DJ and producer driven by faith, movement and expansion through sound. Her musical identity is rooted in the fusion of Afro House, Organic and Melodic, creating deep and immersive sonic narratives. Born in silence and strengthened by discipline, Fuxxia transforms experiences into rhythm and presence into sonic energy. Her music crosses borders, creating dancefloors that value connection, elegance and identity. What once tried to limit her became fuel. What was once doubted turned into direction. More than entertainment, Fuxxia delivers original sonic experiences, reflecting an ever-evolving international journey guided by purpose, artistic sensitivity and global vision.`
+};
+
+function changeLang(lang){
+  document.getElementById('bio-text').innerText = bios[lang];
+}
+</script>
+
+</body>
+</html>
